@@ -1,4 +1,12 @@
 # 📅 Wall Calendar — Interactive React Component
+<img width="1919" height="1030" alt="Screenshot 2026-04-09 113136" src="https://github.com/user-attachments/assets/c29dc9e0-dff3-4698-8ad6-223bc5d16e80" />
+<img width="1919" height="1030" alt="Screenshot 2026-04-09 113108" src="https://github.com/user-attachments/assets/6b784da8-76b1-4fcb-b53e-b103653fdc69" />
+
+
+https://github.com/user-attachments/assets/1e7a030b-acd7-4311-b1c3-b54940c514de
+
+
+
 
 A polished, interactive wall calendar component built with React + Vite. Inspired by the physical wall calendar aesthetic, it features seasonal hero photography, date range selection, persistent notes, and a fully responsive layout.
 
