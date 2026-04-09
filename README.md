@@ -1,9 +1,15 @@
 # 📅 Wall Calendar — Interactive React Component
+
+# Dark Mode 
 <img width="1919" height="1030" alt="Screenshot 2026-04-09 113136" src="https://github.com/user-attachments/assets/c29dc9e0-dff3-4698-8ad6-223bc5d16e80" />
+
+# Light Mode 
 <img width="1919" height="1030" alt="Screenshot 2026-04-09 113108" src="https://github.com/user-attachments/assets/6b784da8-76b1-4fcb-b53e-b103653fdc69" />
 
+# Video demo with responsive design 
+https://github.com/user-attachments/assets/241ce581-3d11-43ea-b42b-03210da0e2e0
 
-https://github.com/user-attachments/assets/1e7a030b-acd7-4311-b1c3-b54940c514de
+
 
 
 
